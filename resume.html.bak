@@ -1,0 +1,102 @@
+<html><head>
+<style>
+body { font-family: Arial, sans-serif; margin: 1in; }
+h1 { font-size: 24pt; }
+h2 { font-size: 18pt; }
+h3 { font-size: 14pt; }
+ul { list-style-type: disc; }
+strong { font-weight: bold; }
+</style>
+</head><body><h1>HEATH BABB</h1>
+<p>
+Inman, SC 29349 
+(864) 347-9766 
+<hbabb@heath-babb.dev> 
+</p>
+<p>
+Visit my online CV at <https://heath-babb.dev> for additional information 
+</p>
+<h2>SUMMARY</h2>
+<p>
+Self-taught backend-focused developer and DevOps enthusiast with 15+ years in geospatial data systems, automation, and workflow engineering. Transitioned from civil design to software development, leveraging Python scripting, API integrations, and cloud deployments to solve real-world problems in data-heavy environments. Eager to apply expertise in building scalable backend services, automating infrastructure, and optimizing systems in a developer or DevOps role. 
+</p>
+<h2>SKILLS</h2>
+<p>
+Web development, backend engineering, DevOps practices, automation scripting, geospatial systems, data analysis/pipelines, LiDAR processing, cloud infrastructure, system integrations. 
+</p>
+<h2>TECHNICAL SKILLS</h2>
+<p>
+Python (FastAPI, scripting/automation), Docker/Kubernetes, CI/CD pipelines, AWS, Digital Ocean, Linux/Arch, Git, SQL/PostgreSQL, JavaScript/TypeScript, Next.js, NestJS, React, Civil 3D (LISP/Python customization), Sass/SaaS, TailwindCSS, GIS tools. 
+</p>
+<h2>PROJECTS</h2>
+<ul>
+<li><strong>Habit Tracker App<strong>: Built a backend service with Python/FastAPI, Dockerized for deployment, integrating real-time data syncing and API endpoints for user habits. (Link to GitHub if available.)</li>
+<li><strong>Survey Calculator Web App<strong>: Developed a Python-based backend for processing alignment data (stations, bearings, curves), exporting to DXF/Shapefiles via libraries like ezdxf and geopandas.</li>
+<li><strong>Other Portfolio Work<strong>: Completed Frontend Mentor challenges in React/Next.js; explored Web3/smart contracts and cybersecurity via Hack The Box/Try Hack Me. (Add more specifics as needed.)</li>
+</ul>
+<h2>EXPERIENCE</h2>
+<p>
+<strong>HB Consultants, LLC<strong> 
+Inman, SC — Owner | Lead Developer & Consultant 
+APRIL 2024 - PRESENT 
+</p>
+<ul>
+<li>Built and deployed custom web applications using Python, JavaScript/TypeScript, Next.js, and NestJS, focusing on backend logic, API development, and responsive frontends for client needs.</li>
+<li>Managed full-stack deployments on AWS and Digital Ocean, including domain setup, hosting, CI/CD pipelines, and containerization with Docker to ensure high availability and scalability.</li>
+<li>Automated geospatial workflows for land surveyors using Python scripts and LISP routines in Civil 3D, reducing manual processing time by up to 50% and improving data accuracy.</li>
+<li>Provided DevOps consulting, including system integrations, infrastructure automation, and uptime optimization for technical operations.</li>
+</ul>
+<p>
+<strong>Civil & Environmental Consultants, Inc.<strong> 
+Greenville, SC — Sr. CAD Technician & Workflow Engineer 
+NOVEMBER 2022 - AUGUST 2024 
+</p>
+<ul>
+<li>Engineered automated survey workflows with Python scripting and AI tools, resulting in a 400% revenue increase through faster data processing and system efficiencies.</li>
+<li>Led Trimble systems integration and training across offices, accelerating adoption by automating data pipelines and ensuring consistent backend data handling.</li>
+<li>Optimized LiDAR data processing pipelines by 150% using standardized scripts and AI, enhancing deliverable quality and system performance.</li>
+<li>Developed CAD standards, automation scripts, and documentation; supervised teams to maintain reliable, scalable project workflows.</li>
+</ul>
+<p>
+<strong>EAS Professionals, Inc.<strong> 
+Greenville, SC — Sr. CAD Technician & Systems Integrator 
+DECEMBER 2017 - NOVEMBER 2022 
+</p>
+<ul>
+<li>Modernized CAD systems by upgrading tools, automating workflows with scripts, and standardizing processes, boosting production speed and team efficiency.</li>
+<li>Directed hardware/software integrations and GIS deployments for geotechnical teams, creating standardized data pipelines that improved field-office coordination and autonomy.</li>
+<li>Led transition to Trimble survey systems, developing custom scripts for data processing and providing staff training to minimize downtime and enhance backend accuracy.</li>
+<li>Established automated data workflows using Python and GIS tools, enabling seamless integration between field devices and office systems.</li>
+</ul>
+<p>
+<strong>Early Career Roles<strong> (2007-2017) 
+Various positions in manufacturing, surveying, and estimation (GE Power, Azimuth Control, Morgan Corp.) 
+</p>
+<ul>
+<li>Automated precision manufacturing and data processing with CNC programming, LISP/Python scripts, and GIS tools, maintaining tolerances and improving operational accuracy.</li>
+<li>Upgraded systems and workflows, including CAD customizations, 3D modeling, LiDAR scanning programs, and network/IT setups, reducing rework and enhancing data pipelines.</li>
+<li>Conducted quantity takeoffs, bid automation with Bid2Win/Primavera P6, and field integrations using GPS/Total Stations, supporting scalable project delivery.</li>
+</ul>
+<h2>EDUCATION</h2>
+<p>
+<strong>Codecademy<strong> 
+Online — Full-Stack Engineer 
+Ongoing 
+Comprehensive program covering frontend and backend web development. 
+</p>
+<p>
+<strong>Scrimba<strong> 
+Online — Frontend Engineer 
+Ongoing 
+Immersive course on HTML, CSS, JavaScript, responsive design, accessibility, and React, in collaboration with Mozilla MDN. 
+</p>
+<p>
+<strong>Spartanburg Community College<strong> 
+Spartanburg, SC — Civil Engineering Technology 
+Associate of Applied Science in infrastructure design, surveying, materials, and construction management. 
+</p>
+<p>
+<strong>Spartanburg Community College<strong> 
+Spartanburg, SC — Machine Tool Technology 
+Associate of Applied Science in setup/operation of machine tools and computer numerical control. 
+</p></body></html>

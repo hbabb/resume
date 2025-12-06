@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@page {
+  size: letter;
+  margin: 0.75in;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0 auto;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  width: 8.5in;
+  background: white;
+  font-family: "Roboto", sans-serif;
+  font-size: 11pt;
+  font-weight: 400;
+  font-style: normal;
+}
+
+ul {
+  padding-left: 2rem;
+}
+
+h1, h2, h3, h4 {
+  page-break-after: avoid;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  background-color: transparent;
+  text-decoration: none;
+  color: inherit;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+.header {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid black;
+  padding-bottom: 0.5rem;
+}
+
+.summary, .skills, .projects, .experience, .education {
+  padding-block: 0.5rem;
+}
+
+.skills h3 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.skills h3:first-child {
+  margin-top: 0;
+}
+
+.skills ul {
+  columns: 2;
+  column-gap: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.skills ul li {
+  break-inside: avoid;
+  margin-bottom: 0.25rem;
+}
+
+.skills p {
+  margin-bottom: 0.5rem;
+}
+
+.skills p strong {
+  font-weight: 600;
+}
